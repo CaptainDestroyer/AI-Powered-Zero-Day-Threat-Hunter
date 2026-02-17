@@ -1,0 +1,19 @@
+# Zero-Day Threat Hunter - Local Frontend Requirements
+# Minimal dependencies for the local demo version
+
+# Core ML and data processing
+tensorflow>=2.8.0
+numpy>=1.21.0
+scikit-learn>=1.0.0
+joblib>=1.1.0
+
+# Web framework
+flask>=2.2.0
+flask-socketio>=5.2.0
+flask-cors>=3.0.10
+
+# API requests
+requests>=2.28.0
+
+# For model serialization
+h5py>=3.6.0

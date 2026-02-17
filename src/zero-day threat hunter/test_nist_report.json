@@ -1,0 +1,163 @@
+{
+  "report_generated": "2025-11-02T13:49:12.076135",
+  "summary": {
+    "total_events": 8,
+    "categories_covered": 5,
+    "covered_categories": [
+      "DE.AE",
+      "ID.AM",
+      "RS.MI",
+      "RS.AN",
+      "ID.RA"
+    ]
+  },
+  "function_distribution": {
+    "Identify": 3,
+    "Protect": 0,
+    "Detect": 2,
+    "Respond": 2,
+    "Recover": 0
+  },
+  "priority_distribution": {
+    "High": 4,
+    "Critical": 2,
+    "Medium": 1
+  },
+  "priority_percentages": {
+    "High": 50.0,
+    "Critical": 25.0,
+    "Medium": 12.5
+  },
+  "recommendations": [
+    "Consider implementing protective measures (NIST PR) such as access controls, data security, and maintenance procedures",
+    "Address 2 critical priority items immediately - these pose significant risk to the organization",
+    "No recovery activities detected - consider implementing resilience and recovery capabilities (NIST RC)"
+  ],
+  "recent_events": [
+    {
+      "timestamp": "2025-11-02T13:49:12.075133",
+      "event_type": "behavioral_anomaly",
+      "event_data": {
+        "score": 1.2,
+        "threshold": 1.0,
+        "severity": "medium"
+      },
+      "nist_mapping": {
+        "function": "Detect",
+        "category": "DE.AE",
+        "subcategory": "DE.AE-2",
+        "description": "Detected events are analyzed to understand attack targets and methods",
+        "priority": "High"
+      }
+    },
+    {
+      "timestamp": "2025-11-02T13:49:12.075133",
+      "event_type": "behavioral_anomaly",
+      "event_data": {
+        "score": 3.2,
+        "threshold": 1.0,
+        "severity": "high"
+      },
+      "nist_mapping": {
+        "function": "Detect",
+        "category": "DE.AE",
+        "subcategory": "DE.AE-3",
+        "description": "Event data are collected and correlated from multiple sources",
+        "priority": "Critical"
+      }
+    },
+    {
+      "timestamp": "2025-11-02T13:49:12.075133",
+      "event_type": "vulnerability",
+      "event_data": {
+        "package": "requests",
+        "version": "2.25.1",
+        "vuln_count": 3,
+        "severity": "high"
+      },
+      "nist_mapping": {
+        "function": "Identify",
+        "category": "ID.RA",
+        "subcategory": "ID.RA-1",
+        "description": "Asset vulnerabilities are identified and documented",
+        "priority": "High"
+      }
+    },
+    {
+      "timestamp": "2025-11-02T13:49:12.075133",
+      "event_type": "vulnerability",
+      "event_data": {
+        "package": "flask",
+        "version": "2.0.1",
+        "vuln_count": 1,
+        "severity": "critical"
+      },
+      "nist_mapping": {
+        "function": "Identify",
+        "category": "ID.RA",
+        "subcategory": "ID.RA-1",
+        "description": "Asset vulnerabilities are identified and documented",
+        "priority": "Critical"
+      }
+    },
+    {
+      "timestamp": "2025-11-02T13:49:12.075133",
+      "event_type": "outdated_package",
+      "event_data": {
+        "package": "numpy",
+        "current": "1.21.0",
+        "latest": "1.26.0"
+      },
+      "nist_mapping": {
+        "function": "Identify",
+        "category": "ID.AM",
+        "subcategory": "ID.AM-2",
+        "description": "Software platforms and applications are inventoried",
+        "priority": "Medium"
+      }
+    },
+    {
+      "timestamp": "2025-11-02T13:49:12.075133",
+      "event_type": "incident_detected",
+      "event_data": {
+        "alert_id": 101,
+        "score": 3.2,
+        "message": "Simulated incident"
+      },
+      "nist_mapping": {
+        "function": "Respond",
+        "category": "RS.AN",
+        "subcategory": "RS.AN-1",
+        "description": "Notifications from detection systems are investigated",
+        "priority": "High"
+      }
+    },
+    {
+      "timestamp": "2025-11-02T13:49:12.075133",
+      "event_type": "threat_mitigated",
+      "event_data": {
+        "alert_id": 101,
+        "action": "simulated_mitigation",
+        "result": "mitigated"
+      },
+      "nist_mapping": {
+        "function": "Respond",
+        "category": "RS.MI",
+        "subcategory": "RS.MI-2",
+        "description": "Incidents are mitigated",
+        "priority": "High"
+      }
+    },
+    {
+      "timestamp": "2025-11-02T13:49:12.075133",
+      "event_type": "recovery_executed",
+      "event_data": {
+        "package": "numpy",
+        "action": "simulated_update",
+        "from": "1.21.0",
+        "to": "1.26.0"
+      },
+      "nist_mapping": null
+    }
+  ]
+}

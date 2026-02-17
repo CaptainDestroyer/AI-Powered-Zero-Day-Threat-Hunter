@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ML models
+*.h5
+*.pkl
+*.joblib
+
+# Media / Documents
+*.mp4
+*.pdf
+*.pptx
+*.docx
+*.jpeg
+Files/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+venv/
